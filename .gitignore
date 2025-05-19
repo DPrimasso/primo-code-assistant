@@ -1,5 +1,17 @@
+# Main project files
 .env
+package-lock.json
+.venv
+
+# Portfolio files
 portfolio/dist/
 portfolio/node_modules/
 portfolio/.env
-.venv
+portfolio/package-lock.json
+
+# Engine files
+engine/node_modules/
+engine/.eslintrc.json
+engine/.prettierrc
+engine/package-lock.json
+engine/.env

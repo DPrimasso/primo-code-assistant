@@ -599,7 +599,7 @@ agent = Agent(
         write_file,
         reapply
     ],
-    model="gpt-4o-2024-08-06",
+    model="o3-2025-04-16",
 
 )
 
