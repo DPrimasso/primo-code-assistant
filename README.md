@@ -31,6 +31,10 @@ Questo progetto utilizza le API di OpenAI per fornire supporto di codice in temp
 
 3. **Configura le variabili d'ambiente**
    Modifica il file `.env` con la tua chiave API di OpenAI.
+   
+    ```plaintext
+    OPENAI_API_KEY=your_api_key_here
+    ```
 
 4. **Installa le dipendenze del portfolio**
    ```bash

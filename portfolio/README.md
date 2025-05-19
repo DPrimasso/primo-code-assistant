@@ -31,18 +31,24 @@ This is a Vue.js-based portfolio project showcasing various projects with intera
    ```bash
    cd portfolio
    ```
+   
+3. **Add environment variables**
+   Create a `.env` file in the root directory and add your OpenAI API key:
+   ```plaintext
+   VITE_APP_OPENAI_API_KEY=your_api_key_here
+   ```
 
-3. **Install dependencies**
+4. **Install dependencies**
    ```bash
    npm install
    ```
 
-4. **Run the development server**
+5. **Run the development server**
    ```bash
    npm run serve
    ```
 
-5. **Build for production**
+6. **Build for production**
    ```bash
    npm run build
    ```
