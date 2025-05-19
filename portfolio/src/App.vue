@@ -13,6 +13,8 @@
     <Divider />
     <Education />
     <Divider />
+    <Projects />
+    <Divider />
     <CTA />
     <Divider />
     <Chatbot />
@@ -56,6 +58,7 @@ import Education from './components/Education.vue'
 import CTA from './components/CTA.vue'
 import Contact from './components/Contact.vue'
 import Chatbot from "./components/Chatbot.vue";
+import Projects from './components/Projects.vue'
 
 export default {
   name: 'App',
@@ -71,7 +74,8 @@ export default {
     Education,
     CTA,
     Contact,
-    Chatbot
+    Chatbot,
+    Projects,
   }
 }
 </script>
