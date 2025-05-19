@@ -27,7 +27,7 @@
     </div>
   </div>
   <div class="minimized-chatbot" v-else @click="toggleChatbot">
-    💬
+    CHATTA CON PRIMOBOT  💬
   </div>
 </template>
 
@@ -42,7 +42,7 @@ export default {
     return {
       userMessage: '',
       chatMessages: [],
-      isOpen: true,
+      isOpen: false,
       // Manteniamo la history dei messaggi API
       apiMessages: [
         {
@@ -197,7 +197,7 @@ export default {
   position: fixed;
   bottom: 20px;
   right: 20px;
-  width: 60px;
+  width: 300px;
   height: 60px;
   background: #007bff;
   color: white;

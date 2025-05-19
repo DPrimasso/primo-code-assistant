@@ -4,7 +4,7 @@
       <h1 class="display-4 fw-bold">
         <span class="typing">Ciao, sono Daniele Primasso</span><span class="cursor"></span>
       </h1>
-      <p class="lead">Software Developer orientato alla crescita continua</p>
+      <p class="card-lead lead">Software Developer orientato alla crescita continua</p>
     </div>
   </header>
 </template>

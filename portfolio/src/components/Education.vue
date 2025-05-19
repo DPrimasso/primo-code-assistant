@@ -10,7 +10,7 @@
         >
           <h5 class="fw-semibold mb-1 text-accent">{{ edu.period }}</h5>
           <h6 class="mb-1">{{ edu.degree }}</h6>
-          <p class="mb-2 text-muted small">{{ edu.institution }}</p>
+          <p class="mb-2 small">{{ edu.institution }}</p>
           <p class="small">{{ edu.details }}</p>
         </div>
       </div>

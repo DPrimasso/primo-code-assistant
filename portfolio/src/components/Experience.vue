@@ -8,7 +8,7 @@
             <h5 class="fw-semibold mb-2" style="color: var(--accent);">
               {{ item.title }} @ <strong>{{ item.company }}</strong>
             </h5>
-            <p class="text-muted small mb-3">{{ item.from }} - {{ item.to }} | {{ item.location }}</p>
+            <p class="small mb-3">{{ item.from }} - {{ item.to }} | {{ item.location }}</p>
             <ul class="ps-4 mb-0">
               <li v-for="bullet in item.bullets" :key="bullet" class="mb-2">{{ bullet }}</li>
             </ul>

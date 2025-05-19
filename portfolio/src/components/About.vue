@@ -7,13 +7,13 @@
         <img :src="profile2" alt="Daniele Primasso ritratto 2" class="profile-img" />
       </div>
       <h2 class="fw-bold mb-4">Chi sono</h2>
-      <p>
-        Software Developer orientato alla crescita continua, con oltre 5 anni di esperienza
+      <p class="card-about">
+        Software Developer orientato alla crescita continua, con oltre 7 anni di esperienza
         nella progettazione e nello sviluppo di soluzioni back-end scalabili e
         performanti. Esperto nella creazione di API REST e microservizi in Node.js,
         Golang e Python.
       </p>
-      <p>
+      <p class="card-about">
         Forte curiosità nell’esplorare tecnologie emergenti come IA e Machine Learning per
         l’analisi di dati oppure protocolli blockchain per integrare soluzioni
         decentralizzate. Motivato da sfide tecniche e obiettivi ambiziosi, mi impegno a

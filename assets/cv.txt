@@ -17,7 +17,7 @@ Linguaggi programazione :	Node Js, Solidity, Golang, Python, Vue JS, Phoenix ( E
 
 Profilo professionale
 
-Software Developer orientato alla crescita continua, con oltre 5 anni di esperienza nella progettazione e nello sviluppo di soluzioni back-end scalabili e performanti. Esperto nella creazione di API REST e microservizi in Node.js, Golang e Python
+Software Developer orientato alla crescita continua, con oltre 7 anni di esperienza nella progettazione e nello sviluppo di soluzioni back-end scalabili e performanti. Esperto nella creazione di API REST e microservizi in Node.js, Golang e Python
 
 Forte curiosità nell’esplorare tecnologie emergenti come IA and Machine Learning per l’analisi di dati oppure protocolli blockchain per integrare, quando opportuno, soluzioni decentralizzate. Motivato da sfide tecniche e obiettivi ambiziosi, mi impegno a trasformare requisiti complessi in prodotti affidabili e ad alto impatto.
 

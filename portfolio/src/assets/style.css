@@ -106,10 +106,23 @@ section h2::after {
 }
 
 /* Typography and text */
-p, .card-text, .small, .lead {
+
+p {
   max-width: 700px;
+}
+
+.card-lead {
   margin: 0 auto 1rem;
 }
+
+.card-about {
+  margin: 0 auto 1rem;
+}
+
+.card-text, .small, .lead {
+  max-width: 700px;
+}
+
 
 /* Headings spacing */
 h2, h3, h5 {
