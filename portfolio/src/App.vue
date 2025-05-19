@@ -15,33 +15,25 @@
     <Divider />
     <CTA />
     <Divider />
-<!--    <Contact />-->
+    <Chatbot />
+    <!--    <Contact />-->
     <footer class="bg-dark text-light py-5">
       <div class="container">
         <div class="row">
-          <div class="col-md-4">
-            <h6>Contatti</h6>
+          <div id="contact" class="col-md-8">
+            <h3>Contatti</h3>
             <p>Email: daniele.primasso@gmail.com</p>
             <a :href="linkedin" target="_blank" class="me-3"><i class="fab fa-linkedin fa-2x"></i></a>
             <a :href="github" target="_blank"><i class="fab fa-github fa-2x"></i></a>
           </div>
           <div class="col-md-4">
-            <h6>Link utili</h6>
+            <h3>Link utili</h3>
             <ul class="list-unstyled">
               <li><a href="#about" class="text-light">About</a></li>
               <li><a href="#skills" class="text-light">Competenze</a></li>
               <li><a href="#experience" class="text-light">Esperienza</a></li>
               <li><a href="#contact" class="text-light">Contatti</a></li>
             </ul>
-          </div>
-          <div class="col-md-4">
-            <h6>Iscriviti</h6>
-            <form>
-              <div class="mb-3">
-                <input type="email" class="form-control" placeholder="La tua email" />
-              </div>
-              <button type="submit" class="btn btn-primary">Subscribe</button>
-            </form>
           </div>
         </div>
         <hr class="bg-secondary mt-4" />
@@ -63,6 +55,7 @@ import Experience from './components/Experience.vue'
 import Education from './components/Education.vue'
 import CTA from './components/CTA.vue'
 import Contact from './components/Contact.vue'
+import Chatbot from "./components/Chatbot.vue";
 
 export default {
   name: 'App',
@@ -77,7 +70,8 @@ export default {
     Experience,
     Education,
     CTA,
-    Contact
+    Contact,
+    Chatbot
   }
 }
 </script>
