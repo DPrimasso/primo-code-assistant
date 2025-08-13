@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/Primo-code-assistant.iml" filepath="$PROJECT_DIR$/Primo-code-assistant.iml" />
+      <module fileurl="file://$PROJECT_DIR$/primo-code-assistant.iml" filepath="$PROJECT_DIR$/primo-code-assistant.iml" />
     </modules>
   </component>
 </project>
